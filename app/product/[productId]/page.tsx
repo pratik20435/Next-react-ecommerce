@@ -9,7 +9,7 @@ import React, { useEffect, useState } from "react";
 import toast from "react-hot-toast";
 
 interface Product {
-  image: string;
+  imageUrl: string;
   _id: string;
   name: string;
   price: number;
@@ -48,7 +48,7 @@ const ProductPage = () => {
 
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center md:space-x-10">
         <Image
-          src={product.image}
+          src={product.imageUrl}
           alt="img"
           width={1000}
           height={1000}
@@ -59,7 +59,7 @@ const ProductPage = () => {
           <div className="flex justify-between items-center">
             <h2 className="text-2xl">{product.name}</h2>
 
-            <div className="text-2xl font-bold -mt-2 relative">
+            {/* <div className="text-2xl font-bold -mt-2 relative">
               <span
                 onClick={() => setOpen(!open)}
                 className="cursor-pointer tracking-widest"
@@ -80,16 +80,16 @@ const ProductPage = () => {
                   </p>
                 </div>
               )}
-            </div>
+            </div> */}
           </div>
 
           <h3 className="text-3xl font-semibold mt-3">${product.price}</h3>
 
-          <Link href={product.link} target="_blank">
+          {/* <Link href={product.link} target="_blank">
             <button className="mt-8 bg-[#212529] hover:bg-[#343A40] text-white px-3 py-2 w-full font-semibold">
               Contact Seller
             </button>
-          </Link>
+          </Link> */}
 
           <p className="font-semibold mt-10 text-lg">Description</p>
           <p className="mt-1">{product.description}</p>

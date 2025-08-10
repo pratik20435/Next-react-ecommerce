@@ -38,7 +38,7 @@ const SearchComponent = () => {
         {products.map((product: Product, index) => (
           <Link href={`/product/${product._id}`} key={index}>
             <Image
-              src={product.image}
+              src={product.imageUrl}
               alt="img"
               width={1000}
               height={1000}

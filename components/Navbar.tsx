@@ -37,11 +37,11 @@ const Navbar = () => {
           />
         </div>
 
-        <Link href={"/add-product"}>
+        {/* <Link href={"/product"}>
           <button className="bg-[#212529] text-white px-3 py-2 rounded-md cursor-pointer">
             Add Product
           </button>
-        </Link>
+        </Link> */}
       </div>
     </nav>
   );

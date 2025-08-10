@@ -29,7 +29,7 @@ const UpdateForm = ({ productId }: { productId: string }) => {
 
   useEffect(() => {
     if (product) {
-      setImageURL(product.image);
+      setImageURL(product.imageUrl);
     }
   }, [product]);
 

@@ -5,8 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 
-
-interface Product{
+interface Product {
   _id: string;
   image: string;
   name: string;
@@ -17,9 +16,10 @@ const ProductList = () => {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    axios
-      .get("/api/fetch-products")
-      .then((response) => setProducts(response.data.products));
+    axios.get("/api/fetch-products").then((response) => {
+      console.log(response, "@response");
+      setProducts(response.data.products);
+    });
   }, []);
   return (
     <div
@@ -30,7 +30,7 @@ const ProductList = () => {
         {products.map((product: Product, index) => (
           <Link href={`/product/${product._id}`} key={index}>
             <Image
-              src={product.image}
+              src={product.imageUrl}
               alt="img"
               width={1000}
               height={1000}
